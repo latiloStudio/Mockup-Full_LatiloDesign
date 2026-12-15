@@ -1,0 +1,8 @@
+{
+  "name": "Atelier 3D — Demo Mockup Sự Kiện",
+  "description": "Nền tảng xem trước và tùy biến mockup 3D tương tác cho dây đeo thẻ, banner standee cuốn và background sân khấu sự kiện.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
